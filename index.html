@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ofmnr loader</title>
+<style>
+/* ---------- page just to centre things ---------- */
+html,body{height:100%;margin:0;background:#111;display:flex;align-items:center;justify-content:center}
+
+/* ---------- the five letters ---------- */
+.CssnAnimations{
+  display:flex;
+  gap:.4rem;
+  font:bold 2.5rem/1 system-ui,monospace;
+  color:#fff;
+}
+.CssnAnimations span{
+  animation: pop .9s cubic-bezier(.6,.05,.35,1.35) infinite alternate;
+  animation-delay: calc(var(--i)*.12s);
+}
+@keyframes pop{
+  0%   { transform: translateY(0) scale(.8); opacity:.3; }
+  100% { transform: translateY(-1.2rem) scale(1); opacity:1; }
+}
+</style>
+</head>
+<body>
+
+<div class="CssnAnimations">
+  <span style="--i:0">I</span>
+  <span style="--i:1">H</span>
+  <span style="--i:2">S</span>
+  <span style="--i:3">A</span>
+  <span style="--i:4">N</span>
+</div>
+
+</body>
+</html>
